@@ -1,1 +1,1 @@
-![캡처](https://user-images.githubusercontent.com/67497759/233759448-fec8ca1f-9eaa-4f5b-a42e-78450429a826.PNG)
+![ERD](https://user-images.githubusercontent.com/67497759/235164037-679742cf-2af1-4441-870d-c65a2e44f38c.PNG)
