@@ -1,5 +1,4 @@
-
-![ERD drawio](https://user-images.githubusercontent.com/67497759/235166512-9ca15a82-abcf-4fe0-ad17-6de24c284930.svg)
+![ERD drawio_modification](https://user-images.githubusercontent.com/67497759/235449488-08133e98-6665-4fdc-9dfe-b493fe82dd3b.svg)
 
 ## 테이블 설명
 ### region 테이블
@@ -24,3 +23,13 @@
 * 사용자가 어떤 매치를 예약했을 때, 예약한 구장의 시간, 주소, 예약을 신청한 날짜, 신청한 매치의 현재 평균 레벨을 가지고 있는 테이블 
 ### cancel_info 테이블
 * 사용자가 신청한 매치를 취소했을 때, 취소한 매치의 정보를 가지고 있는 테이블
+
+***
+**ERD 설계 1차 수정**
+* region 테이블과 level 테이블은 공통 코드 테이블로 두고 enum 타입으로 변경_
+* stadium_info 테이블 명을 stadium으로 변경_
+* stadium_management 테이블 명을 reservable로 변경_
+* stadium_owner 테이블 삭제_
+* match_info 테이블을 삭제하고 테이블에 있던 속성들 중 일부 컬럼(사용할 컬럼)은 reservable 테이블에서 관리하도록 변경_
+* reserved_info 테이블을 명을 reservation으로 변경하고 컬럼 일부 수정 (average_level 컬럼 삭제)
+* cancel_info 테이블 명을 cancel_history로 변경
