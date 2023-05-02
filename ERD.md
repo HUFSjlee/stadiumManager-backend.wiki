@@ -1,4 +1,6 @@
-![ERD drawio_modification](https://user-images.githubusercontent.com/67497759/235449488-08133e98-6665-4fdc-9dfe-b493fe82dd3b.svg)
+
+![ERD drawio _modification](https://user-images.githubusercontent.com/67497759/235586991-f1784a78-50d2-4c3c-a3b4-b762b8dfc3ea.svg)
+
 
 ## 테이블 설명
 ### region 테이블
