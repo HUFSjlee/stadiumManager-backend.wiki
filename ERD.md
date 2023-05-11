@@ -27,7 +27,7 @@
 * 사용자가 신청한 매치를 취소했을 때, 취소한 매치의 정보를 가지고 있는 테이블
 
 ***
-**ERD 설계 1차 수정**
+**ERD 설계 수정 내역**
 * region 테이블과 level 테이블은 공통 코드 테이블로 두고 enum 타입으로 변경_
 * stadium_info 테이블 명을 stadium으로 변경_
 * stadium_management 테이블 명을 reservable로 변경_
