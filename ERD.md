@@ -1,5 +1,7 @@
 
-![ERD drawio _modification](https://github.com/stadiumManager/stadium-backend/assets/67497759/92bcbc46-ed52-4d66-88f6-5357b240fd96)
+![ERD drawio _modification](https://github.com/stadiumManager/stadium-backend/assets/67497759/2a397ffe-51f5-4390-b037-35e5520a3d66)
+
+
 
 
 ## 테이블 설명
