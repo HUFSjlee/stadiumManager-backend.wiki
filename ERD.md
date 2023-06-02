@@ -1,5 +1,6 @@
 
-![ERD drawio _modification](https://github.com/stadiumManager/stadium-backend/assets/67497759/36a982c0-1b6f-4869-9644-c8d49a5c4db8)
+![ERD drawio _modification](https://github.com/stadiumManager/stadium-backend/assets/67497759/98650986-a739-446d-972d-0d04f1817577)
+
 
 
 
